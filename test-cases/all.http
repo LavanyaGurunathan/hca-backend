@@ -1,0 +1,305 @@
+### 1. Fallback - Unknown Symptoms
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": ["unknown", "random"],
+  "age": 33,
+  "gender": "male"
+}
+
+###
+
+### 2. Cardiologist - High Emergency
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": ["chest pain", "arm pain", "sweating", "nausea"],
+  "age": 65,
+  "gender": "male"
+}
+
+###
+
+### 3. Cardiologist - Medium Case
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": ["palpitations", "fatigue", "chest pressure"],
+  "age": 45,
+  "gender": "female"
+}
+
+###
+
+### 4. General Physician - High Severity
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": ["fever", "confusion", "weakness", "breathlessness"],
+  "age": 70,
+  "gender": "male"
+}
+
+###
+
+### 5. General Physician - Low Severity
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": ["runny nose", "sneezing", "fever"],
+  "age": 25,
+  "gender": "female"
+}
+
+###
+
+### 6. ENT Case
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": ["throat pain", "swallow pain", "nasal congestion"],
+  "age": 18,
+  "gender": "male"
+}
+
+###
+
+### 7. Dermatology - High Case
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": ["rash", "blisters", "itching", "lesions"],
+  "age": 30,
+  "gender": "female"
+}
+
+###
+
+### 8. Orthopedic Case
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": ["joint pain", "swelling", "stiffness"],
+  "age": 62,
+  "gender": "male"
+}
+
+###
+
+### 9. Gastroenterology - High Risk
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": ["abdominal pain", "vomiting", "blood stool"],
+  "age": 50,
+  "gender": "male"
+}
+
+###
+
+### 10. Neurology - Critical Case
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": ["seizures", "fainting", "confusion"],
+  "age": 40,
+  "gender": "female"
+}
+
+###
+
+### 11. Pediatric Case (Child Priority)
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": ["fever child", "crying", "lethargy"],
+  "age": 5,
+  "gender": "male"
+}
+
+###
+
+### 12. Elderly Multi-Symptom Case
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": ["breathlessness", "fatigue", "dizziness"],
+  "age": 72,
+  "gender": "female"
+}
+
+###
+
+### 13. Gynecology Case (Female Only)
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": ["bleeding", "pelvic pain", "cramps"],
+  "age": 28,
+  "gender": "female"
+}
+
+###
+
+### 14. Invalid Gender Edge Case
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": ["bleeding"],
+  "age": 30,
+  "gender": "male"
+}
+
+###
+
+### 15. Invalid Input Types
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": "chest pain",
+  "age": "old",
+  "gender": "unknown"
+}
+
+###
+
+### 16. Empty Symptoms Validation
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": [],
+  "age": 25,
+  "gender": "male"
+}
+
+###
+
+### 17. Cardio + Neuro Overlap (Emergency Conflict)
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": ["chest pain", "fainting", "confusion", "sweating", "headache"],
+  "age": 58,
+  "gender": "male"
+}
+
+###
+
+### 18. Gastro + General Overlap
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": ["abdominal pain", "vomiting", "fever", "weakness"],
+  "age": 40,
+  "gender": "female"
+}
+
+###
+
+### 19. ENT + Infection Overlap
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": ["throat pain", "fever", "fatigue", "nasal congestion"],
+  "age": 22,
+  "gender": "male"
+}
+
+###
+
+### 20. Dermatology + Systemic Risk
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": ["rash", "fever", "weakness", "blisters"],
+  "age": 35,
+  "gender": "female"
+}
+
+###
+
+### 21. Orthopedic + Neuro Overlap (Trauma vs Nerve)
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": ["joint pain", "coordination loss", "swelling", "mobility loss"],
+  "age": 67,
+  "gender": "male"
+}
+
+###
+
+### 22. Urology vs General Infection
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": ["burning urination", "fever", "fatigue", "flank pain"],
+  "age": 50,
+  "gender": "male"
+}
+
+###
+
+### 23. Elderly Multi-System Risk Case
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": ["breathlessness", "fatigue", "chest pressure", "confusion", "dizziness"],
+  "age": 75,
+  "gender": "female"
+}
+
+###
+
+### 24. Pediatric Emergency Case
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": ["fever child", "vomiting", "crying", "lethargy"],
+  "age": 3,
+  "gender": "female"
+}
+
+###
+
+### 25. Noisy Real User Input
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{
+  "symptoms": ["fever", "pain", "weakness", "dizziness", "nausea", "fatigue"],
+  "age": 45,
+  "gender": "male"
+}
+
+###
+
+### 26. Test Request
+POST http://localhost:3000/api/patient/generateAnalysis
+Content-Type: application/json
+
+{ "name": "Test Patient", "age": 15, "gender": "male", "bloodGroup": "A-", "contact": "9876543210", "address": "XXX, YYY, ZZZ", "symptoms": [ "chest pain", "chest pressure", "tight chest", "arm pain", "jaw pain", "black stool", "bloating" ] }

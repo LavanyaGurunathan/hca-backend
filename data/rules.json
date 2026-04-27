@@ -1,0 +1,201 @@
+{
+  "rules": [
+    {
+      "specialist": "Cardiologist",
+      "severity": "HIGH",
+      "symptoms": [
+        "chest pain",
+        "chest pressure",
+        "tight chest",
+        "arm pain",
+        "jaw pain",
+        "breathlessness",
+        "sweating",
+        "nausea",
+        "vomiting",
+        "fainting",
+        "rapid pulse"
+      ],
+      "meta": {
+        "domain": "cardiology",
+        "riskWeight": 1.0,
+        "eligibility": { "minAge": 0, "maxAge": 120, "allowedGender": "all" },
+        "criticalSymptoms": true
+      }
+    },
+
+    {
+      "specialist": "Neurologist",
+      "severity": "HIGH",
+      "symptoms": [
+        "seizures",
+        "fainting",
+        "confusion",
+        "headache",
+        "memory loss",
+        "speech issue",
+        "coordination loss",
+        "paralysis"
+      ],
+      "meta": {
+        "domain": "neurology",
+        "riskWeight": 1.0,
+        "eligibility": { "minAge": 0, "maxAge": 120, "allowedGender": "all" },
+        "criticalSymptoms": true,
+        "emergencyPattern": "FAST"
+      }
+    },
+
+    {
+      "specialist": "General Physician",
+      "severity": "HIGH",
+      "symptoms": [
+        "fever",
+        "chills",
+        "weakness",
+        "dehydration",
+        "breathlessness",
+        "low bp",
+        "confusion",
+        "fatigue"
+      ],
+      "meta": {
+        "domain": "general",
+        "riskWeight": 0.9,
+        "role": "triage-fallback",
+        "canEscalateTo": ["Cardiologist", "Neurologist", "ENT Specialist"]
+      }
+    },
+
+    {
+      "specialist": "ENT Specialist",
+      "severity": "MEDIUM",
+      "symptoms": [
+        "throat pain",
+        "ear pain",
+        "hearing loss",
+        "blocked nose",
+        "nasal congestion",
+        "voice loss",
+        "swallow pain"
+      ],
+      "meta": {
+        "domain": "ent",
+        "emergencySymptoms": ["breathing issue", "airway block"]
+      }
+    },
+
+    {
+      "specialist": "Dermatologist",
+      "severity": "HIGH",
+      "symptoms": [
+        "rash",
+        "itching",
+        "redness",
+        "blisters",
+        "skin peeling",
+        "infection",
+        "lesions"
+      ],
+      "meta": {
+        "domain": "dermatology",
+        "systemicRisk": true
+      }
+    },
+
+    {
+      "specialist": "Orthopedic",
+      "severity": "MEDIUM",
+      "symptoms": [
+        "joint pain",
+        "bone pain",
+        "swelling",
+        "stiffness",
+        "fracture",
+        "mobility loss"
+      ],
+      "meta": {
+        "domain": "orthopedic",
+        "traumaRelated": true
+      }
+    },
+
+    {
+      "specialist": "Gastroenterologist",
+      "severity": "HIGH",
+      "symptoms": [
+        "abdominal pain",
+        "vomiting",
+        "blood stool",
+        "black stool",
+        "bloating",
+        "reflux",
+        "nausea"
+      ],
+      "meta": {
+        "domain": "gastroenterology",
+        "subDomain": ["liver", "stomach", "intestine"]
+      }
+    },
+
+    {
+      "specialist": "Urologist",
+      "severity": "MEDIUM",
+      "symptoms": [
+        "burning urination",
+        "frequent urination",
+        "blood urine",
+        "flank pain",
+        "urine infection"
+      ],
+      "meta": {
+        "domain": "urology",
+        "emergencySymptoms": ["urine retention"]
+      }
+    },
+
+    {
+      "specialist": "Gynecologist",
+      "severity": "HIGH",
+      "symptoms": [
+        "period pain",
+        "bleeding",
+        "pelvic pain",
+        "cramps",
+        "dizziness",
+        "pregnancy issue"
+      ],
+      "meta": {
+        "domain": "gynecology",
+        "eligibility": {
+          "minAge": 13,
+          "maxAge": 55,
+          "allowedGender": "female"
+        },
+        "specialConditions": ["pregnancy", "menstrual disorder"]
+      }
+    },
+
+    {
+      "specialist": "Pediatrician",
+      "severity": "HIGH",
+      "symptoms": [
+        "fever child",
+        "crying",
+        "lethargy",
+        "feeding issue",
+        "seizures",
+        "vomiting"
+      ],
+      "meta": {
+        "domain": "pediatrics",
+        "eligibility": {
+          "minAge": 0,
+          "maxAge": 12,
+          "allowedGender": "all"
+        },
+        "criticalAgeGroups": ["infant"]
+      }
+    }
+  ]
+}

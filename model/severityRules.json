@@ -1,0 +1,250 @@
+{
+  "rules": [
+    {
+      "specialist": "Cardiologist",
+      "severity": "HIGH",
+      "symptoms": [
+        "severe chest pain", "crushing chest pressure",
+        "pain radiating to left arm", "pain radiating to jaw",
+        "shortness of breath at rest", "cold sweating",
+        "nausea", "vomiting", "fainting", "rapid pulse"
+      ]
+    },
+    {
+      "specialist": "Cardiologist",
+      "severity": "MEDIUM",
+      "symptoms": [
+        "mild chest discomfort", "palpitations",
+        "irregular heartbeat", "shortness of breath on exertion",
+        "fatigue", "lightheadedness", "exercise intolerance"
+      ]
+    },
+
+    {
+      "specialist": "General Physician",
+      "severity": "HIGH",
+      "symptoms": [
+        "persistent high fever", "chills and shivering",
+        "confusion", "difficulty breathing",
+        "rapid heartbeat", "low blood pressure",
+        "severe weakness", "dehydration"
+      ]
+    },
+    {
+      "specialist": "General Physician",
+      "severity": "MEDIUM",
+      "symptoms": [
+        "fever", "body aches", "fatigue",
+        "headache", "dry cough",
+        "loss of appetite", "sore throat"
+      ]
+    },
+    {
+      "specialist": "General Physician",
+      "severity": "LOW",
+      "symptoms": [
+        "mild fever", "runny nose",
+        "sneezing", "mild fatigue",
+        "scratchy throat"
+      ]
+    },
+
+    {
+      "specialist": "ENT Specialist",
+      "severity": "HIGH",
+      "symptoms": [
+        "severe throat pain", "inability to swallow",
+        "difficulty breathing", "ear bleeding",
+        "severe sinus pressure", "high fever",
+        "voice loss"
+      ]
+    },
+    {
+      "specialist": "ENT Specialist",
+      "severity": "MEDIUM",
+      "symptoms": [
+        "sore throat", "pain while swallowing",
+        "swollen tonsils", "hoarseness",
+        "nasal congestion", "post nasal drip"
+      ]
+    },
+    {
+      "specialist": "ENT Specialist",
+      "severity": "LOW",
+      "symptoms": [
+        "ear discomfort", "blocked ear sensation",
+        "mild hearing reduction", "runny nose",
+        "occasional sneezing"
+      ]
+    },
+
+    {
+      "specialist": "Dermatologist",
+      "severity": "HIGH",
+      "symptoms": [
+        "extensive skin rash", "severe itching",
+        "skin peeling", "blistering",
+        "bleeding skin", "signs of infection",
+        "painful lesions"
+      ]
+    },
+    {
+      "specialist": "Dermatologist",
+      "severity": "MEDIUM",
+      "symptoms": [
+        "moderate acne", "inflamed pimples",
+        "redness", "swelling",
+        "pus formation", "skin sensitivity"
+      ]
+    },
+    {
+      "specialist": "Dermatologist",
+      "severity": "LOW",
+      "symptoms": [
+        "mild rash", "itching",
+        "dry skin", "minor redness",
+        "flaky skin"
+      ]
+    },
+
+    {
+      "specialist": "Orthopedic",
+      "severity": "HIGH",
+      "symptoms": [
+        "severe bone pain", "visible deformity",
+        "inability to bear weight",
+        "loss of limb function",
+        "severe swelling", "bruising"
+      ]
+    },
+    {
+      "specialist": "Orthopedic",
+      "severity": "MEDIUM",
+      "symptoms": [
+        "joint pain", "morning stiffness",
+        "swelling", "reduced mobility",
+        "pain on movement"
+      ]
+    },
+    {
+      "specialist": "Orthopedic",
+      "severity": "LOW",
+      "symptoms": [
+        "mild muscle pain", "slight stiffness",
+        "minor joint discomfort"
+      ]
+    },
+
+    {
+      "specialist": "Gastroenterologist",
+      "severity": "HIGH",
+      "symptoms": [
+        "severe abdominal pain", "persistent vomiting",
+        "blood in stool", "black tarry stool",
+        "unexplained weight loss",
+        "severe dehydration"
+      ]
+    },
+    {
+      "specialist": "Gastroenterologist",
+      "severity": "MEDIUM",
+      "symptoms": [
+        "abdominal discomfort", "bloating",
+        "nausea", "acid reflux",
+        "indigestion", "loss of appetite"
+      ]
+    },
+    {
+      "specialist": "Gastroenterologist",
+      "severity": "LOW",
+      "symptoms": [
+        "mild stomach upset", "gas",
+        "occasional heartburn"
+      ]
+    },
+
+    {
+      "specialist": "Neurologist",
+      "severity": "HIGH",
+      "symptoms": [
+        "seizures", "loss of consciousness",
+        "sudden severe headache",
+        "confusion", "memory loss",
+        "difficulty speaking",
+        "loss of coordination"
+      ]
+    },
+    {
+      "specialist": "Neurologist",
+      "severity": "MEDIUM",
+      "symptoms": [
+        "recurrent headaches", "migraine",
+        "blurred vision", "dizziness",
+        "nausea", "light sensitivity"
+      ]
+    },
+
+    {
+      "specialist": "Urologist",
+      "severity": "HIGH",
+      "symptoms": [
+        "blood in urine", "severe flank pain",
+        "fever with chills",
+        "nausea and vomiting",
+        "urinary retention"
+      ]
+    },
+    {
+      "specialist": "Urologist",
+      "severity": "MEDIUM",
+      "symptoms": [
+        "burning urination", "frequent urination",
+        "urgency", "lower abdominal pain",
+        "cloudy urine"
+      ]
+    },
+
+    {
+      "specialist": "Gynecologist",
+      "severity": "HIGH",
+      "symptoms": [
+        "heavy menstrual bleeding",
+        "severe abdominal cramps",
+        "dizziness", "fainting",
+        "severe pelvic pain"
+      ]
+    },
+    {
+      "specialist": "Gynecologist",
+      "severity": "MEDIUM",
+      "symptoms": [
+        "irregular periods", "mild pelvic pain",
+        "fatigue", "mood swings",
+        "back pain"
+      ]
+    },
+
+    {
+      "specialist": "Pediatrician",
+      "severity": "HIGH",
+      "symptoms": [
+        "high fever in child",
+        "persistent crying",
+        "lethargy",
+        "difficulty breathing",
+        "seizures",
+        "refusal to eat"
+      ]
+    },
+    {
+      "specialist": "Pediatrician",
+      "severity": "MEDIUM",
+      "symptoms": [
+        "fever", "vomiting",
+        "irritability",
+        "loss of appetite",
+        "mild dehydration"
+      ]
+    }
+  ]
+}
